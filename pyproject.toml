@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "truss-equilibrium"
+version = "1.0.0"
+description = "2D and 3D pin-jointed truss equilibrium analysis"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "matplotlib>=3.7"]
+
+[project.scripts]
+truss-solve = "truss_equilibrium.cli:main"
+truss-gui = "truss_equilibrium.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
