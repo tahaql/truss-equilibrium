@@ -62,3 +62,18 @@ reference and are not the supported solver.
 این پروژه از تمرین درس استاتیک به یک حل‌گر مشترک خرپای دوبعدی و سه‌بعدی
 تبدیل شده است. راهنمای مدل، طراحی و محدودیت‌ها در
 [مستندات فارسی](docs/ENGINEERING_FA.md) آمده است.
+
+## Robot frame load cases
+
+The load-envelope command evaluates independent static load cases on the
+same geometry and reports each member's minimum and maximum axial force
+with the governing case names.
+
+```sh
+truss-envelope examples/robot_frame_cases.json
+python tests/gui_smoke.py
+```
+
+The GUI also accepts models with a `load_cases` mapping. The example uses
+illustrative equivalent static loads. Dynamic loads must be derived separately.
+The GUI smoke test requires a desktop display.

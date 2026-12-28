@@ -12,6 +12,7 @@ dependencies = ["numpy>=1.24", "matplotlib>=3.7"]
 [project.scripts]
 truss-solve = "truss_equilibrium.cli:main"
 truss-gui = "truss_equilibrium.gui:main"
+truss-envelope = "truss_equilibrium.envelope:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

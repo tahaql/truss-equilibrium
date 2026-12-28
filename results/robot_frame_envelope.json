@@ -1,0 +1,148 @@
+{
+  "members": [
+    {
+      "nodes": [
+        "A",
+        "B"
+      ],
+      "min_N": 174.99999999999997,
+      "min_case": "payload_left",
+      "max_N": 325.0,
+      "max_case": "payload_right"
+    },
+    {
+      "nodes": [
+        "A",
+        "C"
+      ],
+      "min_N": -459.6194077712559,
+      "min_case": "payload_left",
+      "max_N": -247.48737341529164,
+      "max_case": "payload_right"
+    },
+    {
+      "nodes": [
+        "B",
+        "C"
+      ],
+      "min_N": -459.6194077712559,
+      "min_case": "payload_right",
+      "max_N": -247.48737341529164,
+      "max_case": "payload_left"
+    }
+  ],
+  "largest_absolute_force_case": "payload_right",
+  "cases": {
+    "payload": {
+      "members": [
+        {
+          "nodes": [
+            "A",
+            "B"
+          ],
+          "force_N": 250.0
+        },
+        {
+          "nodes": [
+            "A",
+            "C"
+          ],
+          "force_N": -353.5533905932738
+        },
+        {
+          "nodes": [
+            "B",
+            "C"
+          ],
+          "force_N": -353.5533905932738
+        }
+      ],
+      "reactions_N": {
+        "A": [
+          -0.0,
+          250.0
+        ],
+        "B": [
+          0.0,
+          250.0
+        ]
+      },
+      "equilibrium_residual_N": 1.2923730472203638e-14,
+      "matrix_condition_number": 4.070203243073539
+    },
+    "payload_right": {
+      "members": [
+        {
+          "nodes": [
+            "A",
+            "B"
+          ],
+          "force_N": 325.0
+        },
+        {
+          "nodes": [
+            "A",
+            "C"
+          ],
+          "force_N": -247.48737341529164
+        },
+        {
+          "nodes": [
+            "B",
+            "C"
+          ],
+          "force_N": -459.6194077712559
+        }
+      ],
+      "reactions_N": {
+        "A": [
+          -150.0,
+          175.0
+        ],
+        "B": [
+          0.0,
+          325.0
+        ]
+      },
+      "equilibrium_residual_N": 1.680084961386473e-14,
+      "matrix_condition_number": 4.070203243073539
+    },
+    "payload_left": {
+      "members": [
+        {
+          "nodes": [
+            "A",
+            "B"
+          ],
+          "force_N": 174.99999999999997
+        },
+        {
+          "nodes": [
+            "A",
+            "C"
+          ],
+          "force_N": -459.6194077712559
+        },
+        {
+          "nodes": [
+            "B",
+            "C"
+          ],
+          "force_N": -247.48737341529164
+        }
+      ],
+      "reactions_N": {
+        "A": [
+          150.0,
+          325.0
+        ],
+        "B": [
+          0.0,
+          175.0
+        ]
+      },
+      "equilibrium_residual_N": 3.439749981213128e-14,
+      "matrix_condition_number": 4.070203243073539
+    }
+  }
+}
